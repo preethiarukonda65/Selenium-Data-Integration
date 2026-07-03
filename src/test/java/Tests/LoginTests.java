@@ -4,6 +4,7 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import Base.BaseTest;
+import DataProviders.ExcelDataProvider;
 import DataProviders.dataprovider;
 import Pages.LoginPage;
 import Utilities.configReader;
@@ -11,7 +12,7 @@ import Utilities.configReader;
 public class LoginTests extends BaseTest {
 	
 
-	@Test(dataProvider="LoginCreds", dataProviderClass = dataprovider.class)
+	@Test(dataProvider="loginData", dataProviderClass = ExcelDataProvider.class)
 	public void testLogin(String un,String pswd,boolean res) {
 		LoginPage login = new LoginPage(driver);
 

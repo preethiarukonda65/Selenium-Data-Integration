@@ -15,7 +15,7 @@ public class configReader {
 
             FileInputStream fis = new FileInputStream(
                     System.getProperty("user.dir")
-                            + "/src/test/resources/FireConfig.properties");
+                            + "/src/test/resources/chromeConfig2.properties");
 
             properties.load(fis);
 
